@@ -1,6 +1,7 @@
 import { Bath, Box, Palette, Redo2, RefreshCw, Ruler, Undo2, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import type { ModelViewerElement } from "@google/model-viewer";
+import { Analytics } from "@vercel/analytics/react";
 import { Dimension3DPreview } from "./components/Dimension3DPreview";
 import { bowlOptions } from "./data/bowlOptions";
 import type { BowlOption, BowlQuantity, FaucetHoleOption, MountingType, SinkConfiguration, SinkDimensions } from "./types/configurator";
@@ -2043,6 +2044,7 @@ function App() {
           </section>
         </div>
       )}
+      <Analytics />
     </main>
   );
 }
